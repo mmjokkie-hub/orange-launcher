@@ -15,7 +15,7 @@ jobs:
 
       - name: Extract Orange Launcher source
         run: |
-          unzip -o ORANGE-LAUNCHER-2.0-fixed-source.zip -d .
+          unzip -o ORANGE-LAUNCHER-2.0-kotlin-fixes.zip -d .
           test -f android/settings.gradle.kts
           echo "Source extracted successfully"
 
