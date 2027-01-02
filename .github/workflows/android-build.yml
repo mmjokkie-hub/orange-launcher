@@ -12,8 +12,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-       - name: Extract Orange Launcher source
+      - name: Extract Orange Launcher source
         run: |
           unzip -o ORANGE-LAUNCHER-2.2.1-person-only-build-fix.zip -d .
           cp -a orange-launcher-2.0-fixed/. .
