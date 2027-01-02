@@ -1,3 +1,4 @@
+
 name: Android Debug APK Build
 
 on:
@@ -12,12 +13,14 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
       - name: Extract Orange Launcher source
         run: |
-          unzip -o ORANGE-LAUNCHER-2.2.1-person-only-build-fix.zip -d .
+          unzip -o ORANGE-LAUNCHER-2.2.2-close-fix.zip -d .
           cp -a orange-launcher-2.0-fixed/. .
           test -f android/settings.gradle.kts
           echo "Source extracted successfully"
+
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
